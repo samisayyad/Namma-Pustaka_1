@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "9du3QGg7s-dLRIE2w3bd3"
+uri = "file://artifacts/mobile/assets/images/icon.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "wWmcWIwI7-A54jbOwcRrZ"
+uri = "file://artifacts/mobile/assets/images/splash.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Klu6zzEdE9ObD9ZY0FlMp"
+uri = "file://artifacts/mobile/assets/images/onboarding1.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "DEJfUThiQOgQl8lkVALSV"
+uri = "file://artifacts/mobile/assets/images/onboarding2.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "1KOTi4xwvoojQtWm3ukDM"
+uri = "file://artifacts/mobile/assets/images/onboarding3.png"
+type = "image"
+title = "generated_image"
